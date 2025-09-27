@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+#result b {
+  font-size: 1.05rem;
+}
